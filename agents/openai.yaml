@@ -1,0 +1,4 @@
+interface:
+  display_name: "LangGraph Multi-Agent"
+  short_description: "Build supervisor-routed LangGraph agents"
+  default_prompt: "Use $langgraph-multi-agent to build a supervisor-routed LangGraph workflow."

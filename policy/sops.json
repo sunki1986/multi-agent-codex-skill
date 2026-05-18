@@ -1,0 +1,32 @@
+[
+  {
+    "department": "HR",
+    "title": "Annual Leave Requests",
+    "content": "Employees should submit annual leave requests in the HR portal at least 10 business days before the planned start date. Managers must approve or reject requests within 3 business days. Emergency leave may be submitted retrospectively with manager approval."
+  },
+  {
+    "department": "HR",
+    "title": "Remote Work Eligibility",
+    "content": "Employees may request remote work after completing 60 days of employment. Requests require manager approval and must confirm availability during core collaboration hours from 10:00 to 15:00 local time."
+  },
+  {
+    "department": "Finance",
+    "title": "Expense Reimbursement",
+    "content": "Expense claims must be submitted within 30 days of purchase with itemized receipts. Claims above 500 require department head approval. Alcohol, personal subscriptions, and unapproved upgrades are not reimbursable."
+  },
+  {
+    "department": "Finance",
+    "title": "Vendor Invoice Approval",
+    "content": "Vendor invoices must include a purchase order number, supplier tax details, and proof of delivery. Finance processes valid invoices within 15 business days after budget owner approval."
+  },
+  {
+    "department": "IT",
+    "title": "Password Reset Protocol",
+    "content": "Employees must reset passwords through the self-service identity portal. If locked out, they should contact the IT service desk, complete identity verification, and set a new password with at least 14 characters."
+  },
+  {
+    "department": "IT",
+    "title": "Device Incident Reporting",
+    "content": "Lost, stolen, or compromised devices must be reported to IT within 1 hour. IT will remotely lock the device, rotate affected credentials, and issue a replacement after manager confirmation."
+  }
+]
